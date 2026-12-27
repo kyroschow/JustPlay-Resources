@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JustPlay for Jellyfin</title>
+<meta name="description" content="Watch your Jellyfin library on iPhone, iPad and Android.">
+<link rel="icon" href="icon.png">
+<style>
+:root { --gold: #cd9341; --ink: #0c0a07; --paper: #fff; }
+* { box-sizing: border-box; min-width: 0; }
+html { background: var(--ink); }
+body { margin: 0; color: var(--ink); background: var(--gold); font: 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overflow-x: clip; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--paper); outline-offset: 3px; }
+.band { padding: clamp(28px, 5vw, 72px) max(5vw, 20px); }
+.band > div { max-width: 1160px; margin: auto; }
+h1 { font-size: clamp(40px, 7vw, 76px); line-height: 1; letter-spacing: -.03em; margin: 0 0 18px; }
+h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 20px; }
+p { margin: 0 0 14px; max-width: 34em; }
+
+.hero > div { display: grid; grid-template-columns: 1.1fr 1fr; gap: 5vw; align-items: center; }
+.hero p { font-size: clamp(18px, 2vw, 22px); }
+.logo { width: 100%; display: block; }
+.get { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.get a { display: inline-flex; align-items: center; min-height: 54px; padding: 0 26px; border-radius: 27px; background: var(--ink); color: var(--paper); font-weight: 650; text-decoration: none; }
+.get a + a { background: none; color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.get a:hover { background: var(--paper); color: var(--ink); box-shadow: none; }
+
+.dark { background: var(--ink); color: #f6efe4; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 5vw; }
+li { padding: 16px 0; border-top: 1px solid #3a3022; font-size: 18px; }
+
+.android > div { display: grid; grid-template-columns: 1fr auto; gap: 5vw; align-items: center; }
+.android img { width: clamp(150px, 20vw, 220px); display: block; border-radius: 12px; }
+.small { font-size: 15px; }
+footer { background: var(--ink); color: #b9ab95; font-size: 15px; }
+footer div { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+@media (max-width: 720px) {
+  .hero > div { grid-template-columns: 1fr; }
+  .logo { order: -1; width: min(62vw, 300px); }
+  .android > div { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="band hero"><div>
+  <div>
+    <h1>JustPlay</h1>
+    <p>Watch your Jellyfin library on iPhone, iPad and Android.</p>
+    <div class="get">
+      <a href="https://apps.apple.com/app/id6761976412">App Store</a>
+      <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay.apk">Android preview</a>
+    </div>
+  </div>
+  <svg class="logo" viewBox="150 210 712 596" aria-hidden="true"><path d="M260 226H540V585C540 715 465 790 328 790C265 790 215 770 166 739L210 669C245 693 280 705 323 705C388 705 429 660 429 585V310H260ZM577 358 846 512 577 665Z"/></svg>
+</div></header>
+
+<section class="band dark"><div>
+  <h2>Your videos, as they are</h2>
+  <ul>
+    <li>Plays original files in almost any format</li>
+    <li>Picks up where you left off on any device</li>
+    <li>Subtitles, audio tracks, chapters and seek previews</li>
+    <li>Skips intros and credits</li>
+    <li>360° and 3D videos on iPhone and iPad</li>
+    <li>Downloads and photo albums on iPhone and iPad</li>
+    <li>Stands on its own when a foldable is half folded</li>
+    <li>No ads, no tracking</li>
+  </ul>
+</div></section>
+
+<section class="band android" id="android"><div>
+  <div>
+    <h2>Android preview</h2>
+    <p>For Android 10 and later. Open the downloaded file and allow the install if your phone asks.</p>
+    <p>Still to come: opening libraries, downloads, photo albums, and 360° and 3D videos.</p>
+    <div class="get">
+      <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay.apk">Download APK</a>
+      <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay-32bit.apk">Older 32-bit phones</a>
+    </div>
+  </div>
+  <img src="qr-android.svg" alt="QR code to download the Android preview">
+</div></section>
+
+<footer class="band"><div>
+  <a href="https://github.com/kyroschow/JustPlay-Resources/blob/main/PRIVACY.md">Privacy</a>
+  <a href="https://github.com/kyroschow/JustPlay-Resources/releases">All versions</a>
+  <a href="https://github.com/kyroschow/JustPlay-Resources/blob/main/LICENSES.md">Licenses</a>
+  <span>JustPlay is not affiliated with the Jellyfin project.</span>
+</div></footer>
+</body>
+</html>
