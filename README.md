@@ -6,7 +6,7 @@
 
 Watch your Jellyfin library on iPhone, iPad and Android.
 
-[App Store](https://apps.apple.com/app/id6761976412) · [Android preview](https://kyroschow.github.io/JustPlay-Resources/) · [All versions](https://github.com/kyroschow/JustPlay-Resources/releases) · [Privacy](PRIVACY.md)
+[App Store](https://apps.apple.com/app/id6761976412) · [Android preview](https://justplay.chichow.cc) · [All versions](https://github.com/kyroschow/JustPlay-Resources/releases) · [Privacy](PRIVACY.md)
 
 </div>
 
