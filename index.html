@@ -31,15 +31,12 @@ p { margin: 0 0 14px; max-width: 34em; }
 ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 0 5vw; }
 li { padding: 16px 0; border-top: 1px solid #3a3022; font-size: 18px; }
 
-.android > div { display: grid; grid-template-columns: 1fr auto; gap: 5vw; align-items: center; }
-.android img { width: clamp(150px, 20vw, 220px); display: block; border-radius: 12px; }
 .small { font-size: 15px; }
 footer { background: var(--ink); color: #b9ab95; font-size: 15px; }
 footer div { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 @media (max-width: 720px) {
   .hero > div { grid-template-columns: 1fr; }
   .logo { order: -1; width: min(62vw, 300px); }
-  .android > div { grid-template-columns: 1fr; }
 }
 </style>
 </head>
@@ -71,16 +68,13 @@ footer div { display: flex; flex-wrap: wrap; gap: 8px 24px; }
   </ul>
 </div></section>
 
-<section class="band android" id="android"><div>
-  <div>
-    <h2>Android preview</h2>
-    <p>For Android 10 and later. Open the downloaded file and allow the install if your phone asks.</p>
-    <div class="get">
-      <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay.apk">Download APK</a>
-      <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay-32bit.apk">Older 32-bit phones</a>
-    </div>
+<section class="band" id="android"><div>
+  <h2>Android preview</h2>
+  <p>For Android 10 and later. Open the downloaded file and allow the install if your phone asks.</p>
+  <div class="get">
+    <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay.apk">Download APK</a>
+    <a href="https://github.com/kyroschow/JustPlay-Resources/releases/latest/download/JustPlay-32bit.apk">Older 32-bit phones</a>
   </div>
-  <img src="qr-android.svg" alt="QR code to download the Android preview">
 </div></section>
 
 <footer class="band"><div>
